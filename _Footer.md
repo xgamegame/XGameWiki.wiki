@@ -1,1 +1,1 @@
-[XGame 中文规则详解]()
+[XGame 中文规则详解](https://github.com/xgamegame/XGameWiki/wiki/XGame-Wiki-Explained)
