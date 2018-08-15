@@ -1,4 +1,4 @@
-# [XGame 规则详解](#XGame-Wiki-Explained)
+# [XGame 规则详解](https://github.com/xgamegame/XGameWiki/wiki/XGame-Wiki-Explained)
 
 * [XGame 前言](XGame-Wiki-Explained#jump0)
 * [一、基础规则](XGame-Wiki-Explained#jump1)
