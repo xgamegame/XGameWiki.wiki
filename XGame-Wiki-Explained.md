@@ -138,7 +138,7 @@ XGame博彩游戏，每期都设置1个总奖池（首期总奖池为5ETH），�
 
 ## <a id="jump3-2">2、去中心化 MetaMask 的安装流程</a>
 
-1.开谷歌浏览器前往 https://metamask.io/ ，进行去中心化钱包插件安装
+1.开谷歌浏览器前往这里进行去中心化钱包插件安装： https://metamask.io/ 
 
 ![图片1](https://i.imgur.com/GNI7ZDD.png)
 
