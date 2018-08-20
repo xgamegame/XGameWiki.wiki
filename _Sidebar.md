@@ -15,3 +15,5 @@
 	* [1、参与流程](XGame-Wiki-Explained#jump3-1)
 	* [2、去中心化MetaMask安装流程](XGame-Wiki-Explained#jump3-2)
 * [四、XGT（XGame Token）](XGame-Wiki-Explained#jump4)
+
+# [XGT介绍（XGame Token）](XGame-Token)
