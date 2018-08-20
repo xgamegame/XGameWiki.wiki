@@ -1,3 +1,5 @@
+# XGT（XGame Token）
+
 XGT（XGame Token）为鼓励用户参与XGame区块链游戏而赠送的积分，XGT是标准的基于以太坊ERC20的智能合约，总量为5亿。积分分配比例如下所示：
 
 |积分用途|	总奖池ETH分配比例|
