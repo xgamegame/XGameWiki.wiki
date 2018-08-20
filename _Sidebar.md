@@ -14,6 +14,7 @@
 * [三、如何参与XGame游戏](XGame-Wiki-Explained#jump3)
 	* [1、参与流程](XGame-Wiki-Explained#jump3-1)
 	* [2、去中心化MetaMask安装流程](XGame-Wiki-Explained#jump3-2)
-* [四、XGT（XGame Token）](XGame-Wiki-Explained#jump4)
+* [四、参与XGame的理由](XGame-Wiki-Explained#jump4)
+* [五、风险是什么呢？](XGame-Wiki-Explained#jump5)
 
 # [XGT介绍（XGame Token）](XGame-Token)
