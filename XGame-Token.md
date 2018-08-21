@@ -11,4 +11,6 @@ XGT（XGame Token）为鼓励用户参与XGame区块链游戏而赠送的积分�
 
 **团队** - 同比例解冻：剩余20%的XGT归属团队部分，用于项目运营、维护及后续更新等用途，该部分积分随博彩挖矿赠送的XGT同比例解冻发放。即博彩挖矿每赠送1个XGT，团队部分将解冻发放1*（20% / 80%）个XGT。
 
-XGame项目正在寻找二级市场合作方，XGT即将上线二级市场流通。
+XGame项目正在寻找二级市场合作方，XGT即将上线二级市场流通。关于XGT及市场相关的话题你可以联系XGame的邮箱进行沟通： xgamemarker@gmail.com
+
+你可以加入XGame电报群进行讨论： [https://t.me/xgamegroup](https://t.me/xgamegroup)
