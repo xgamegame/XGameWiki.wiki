@@ -1,11 +1,11 @@
 # XGame游戏参与指南
 
-![logo](https://i.imgur.com/BDPUdF0.png)
-
 - [一、准备工作](#jump1)
 - [二、详细操作步骤](#jump2)
 - [三、去中心化 MetaMask 的安装流程](#jump3)
 - [加入讨论](#jump4)
+
+![logo](https://i.imgur.com/BDPUdF0.png)
 
 XGame博彩游戏是一款直接在以太坊网络上运行的分散式区块链游戏，该游戏由智能合约精心编程和部署，游戏本身完全去中心化，不受任何人控制，它将自动运行直到以太坊网络死亡。
 
