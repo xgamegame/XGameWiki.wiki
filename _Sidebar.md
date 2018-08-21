@@ -24,3 +24,5 @@
 - [加入讨论](XGame-Setup-Guide#jump4)
 
 # [XGT介绍（XGame Token）](XGame-Token)
+
+# [如何查收XGT](How-To-Check-XGT)
