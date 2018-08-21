@@ -12,9 +12,15 @@
 	* [4、持币分红](XGame-Wiki-Explained#jump2-4)
 	* [5、奖池膨胀与缩减](XGame-Wiki-Explained#jump2-5)
 * [三、如何参与XGame游戏](XGame-Wiki-Explained#jump3)
-	* [1、参与流程](XGame-Wiki-Explained#jump3-1)
-	* [2、去中心化MetaMask安装流程](XGame-Wiki-Explained#jump3-2)
 * [四、参与XGame的理由](XGame-Wiki-Explained#jump4)
 * [五、风险是什么呢？](XGame-Wiki-Explained#jump5)
+* [六、联系我们](XGame-Wiki-Explained#jump6)
+
+# [XGame游戏参与指南](XGame-Setup-Guide)
+
+- [一、准备工作](XGame-Setup-Guide#jump1)
+- [二、详细操作步骤](XGame-Setup-Guide#jump2)
+- [三、去中心化 MetaMask 的安装流程](XGame-Setup-Guide#jump3)
+- [加入讨论](XGame-Setup-Guide#jump4)
 
 # [XGT介绍（XGame Token）](XGame-Token)
