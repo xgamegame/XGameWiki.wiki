@@ -10,6 +10,8 @@
 
 [XGT介绍（XGame Token）](XGame-Token)
 
+[如何查收游戏中获得的XGT](How-To-Check-XGT)
+
 我们欢迎并十分鼓励用户及广大智能合约爱好者参与进游戏当中，并对游戏规则、机制设计、代码实现等诸多方面进行讨论、发表意见、提供建议。
 
 你可以加入XGame电报群进行讨论： [https://t.me/xgamegroup](https://t.me/xgamegroup)
