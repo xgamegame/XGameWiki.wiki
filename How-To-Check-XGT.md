@@ -2,9 +2,9 @@
 
 XGT在玩家投注后，由智能合约自动向玩家地址发放，玩家可通过区块链浏览器进行查询：
 
-查询链接：
+查询链接：https://kovan.etherscan.io/address/0x58e30E90a74955D4fffAd596c4F1C9eaD3e6A77c#readContract
 
-在查询栏中输入玩家自己的地址即可查看XGT相关记录。
+在页面下方 “5. balanceOf” 查询栏中输入玩家自己的地址即可查看XGT相关记录。
 
 ![logo](https://i.imgur.com/BDPUdF0.png)
 
