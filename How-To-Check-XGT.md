@@ -48,6 +48,6 @@ XGT博彩挖矿机制由智能合约按规则自动发放，在XGame页面的“
 
 你可以加入XGame电报群进行讨论： [https://t.me/xgamegroup](https://t.me/xgamegroup)
 
-关于XGT及市场相关的话题你也可以联系XGame的邮箱进行沟通： xgamemarker@gmail.com
+商务合作请联系XGame的邮箱进行沟通： xgamemarker@gmail.com
 
 我们也十分期待能与您一同见证智能合约大繁荣的到来。参与进来，你会发现更多！敬请期待！
